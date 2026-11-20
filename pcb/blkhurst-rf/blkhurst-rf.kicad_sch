@@ -24220,7 +24220,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "UP / POWER"
 			(at 246.38 217.1701 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24231,7 +24231,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "blkhurst-rf:430133050816"
 			(at 252.73 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -24242,7 +24242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430133050816.pdf"
 			(at 252.73 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -24255,6 +24255,50 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 247.65 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 247.65 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "430133050816"
+			(at 247.65 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "710-430133050816"
+			(at 247.65 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/430133050816?qs=ufv2HEpFn%252BRy3i84BABEDg%3D%3D"
+			(at 247.65 218.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27990,7 +28034,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "blkhurst-rf:430133050816"
 			(at 355.6 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -28001,7 +28045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/430133050816.pdf"
 			(at 355.6 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -28014,6 +28058,50 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 360.68 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Wurth Elektronik"
+			(at 360.68 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "430133050816"
+			(at 360.68 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "710-430133050816"
+			(at 360.68 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/430133050816?qs=ufv2HEpFn%252BRy3i84BABEDg%3D%3D"
+			(at 360.68 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
