@@ -2995,7 +2995,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at 20.32 0 180)
 				(length 5.08)
 				(name "+"
@@ -3359,7 +3359,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "USB"
-			(at 8.89 1.2701 0)
+			(at -7.366 21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3370,7 +3370,7 @@
 			)
 		)
 		(property "Value" "USB4215-03-A"
-			(at 8.89 -1.2699 0)
+			(at -7.366 19.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3443,7 +3443,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin power_out line
 				(at 13.97 11.43 180)
 				(length 6.35)
 				(name "VBUS"
@@ -3551,7 +3551,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at 13.97 8.89 180)
 				(length 6.35)
 				(name "VBUS"

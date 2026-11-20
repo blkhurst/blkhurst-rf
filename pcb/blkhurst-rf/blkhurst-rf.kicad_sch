@@ -5024,7 +5024,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 20.32 0 180)
 					(length 5.08)
 					(name "+"
@@ -5388,7 +5388,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "USB"
-				(at 8.89 1.2701 0)
+				(at -7.366 21.844 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5399,7 +5399,7 @@
 				)
 			)
 			(property "Value" "USB4215-03-A"
-				(at 8.89 -1.2699 0)
+				(at -7.366 19.304 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5472,7 +5472,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin power_out line
 					(at 13.97 11.43 180)
 					(length 6.35)
 					(name "VBUS"
@@ -5580,7 +5580,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 13.97 8.89 180)
 					(length 6.35)
 					(name "VBUS"
@@ -7112,6 +7112,12 @@
 		(uuid "85eaab93-43db-42e7-88a3-c28962fbbde4")
 	)
 	(junction
+		(at 57.15 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86a3919f-7457-4fca-a5ba-cf84bc79e07c")
+	)
+	(junction
 		(at 182.88 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7248,6 +7254,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dee368c3-a0b9-41ac-bdc4-52a36d1868aa")
+	)
+	(junction
+		(at 119.38 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5facbfc-bd72-423b-8f44-15b609b04b9c")
 	)
 	(junction
 		(at 157.48 255.27)
@@ -7463,7 +7475,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 69.85) (xy 62.23 69.85)
+			(xy 52.07 69.85) (xy 57.15 69.85)
 		)
 		(stroke
 			(width 0)
@@ -9403,6 +9415,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 69.85) (xy 62.23 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91006060-87a2-42a7-b455-8c8d916f8312")
+	)
+	(wire
+		(pts
 			(xy 86.36 40.64) (xy 86.36 44.45)
 		)
 		(stroke
@@ -10353,7 +10375,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 137.16) (xy 119.38 139.7)
+			(xy 119.38 137.16) (xy 119.38 138.43)
 		)
 		(stroke
 			(width 0)
@@ -10880,6 +10902,16 @@
 			(type default)
 		)
 		(uuid "f966e254-affc-4515-8d71-ccfb1282aaf6")
+	)
+	(wire
+		(pts
+			(xy 119.38 138.43) (xy 119.38 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f97d2318-b763-475d-a47b-4634314aa9a7")
 	)
 	(wire
 		(pts
@@ -22086,6 +22118,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 57.15 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a48da8d0-29c1-4354-80b8-3fbfa9439767")
+		(property "Reference" "#FLG02"
+			(at 57.15 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 57.15 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from. Needed after inductor since ERC can't follow power through inductor."
+			(at 57.15 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c835dc2e-99e4-436d-a0c1-797825cc194a")
+		)
+		(instances
+			(project "blkhurst-rf"
+				(path "/fe3e3683-c537-4fac-9094-b372df36db88"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 360.68 154.94 0)
 		(unit 1)
@@ -24475,6 +24586,85 @@
 			(project "blkhurst-rf"
 				(path "/fe3e3683-c537-4fac-9094-b372df36db88"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 119.38 138.43 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3ba360a-4d55-47dd-a22c-3fce04a49422")
+		(property "Reference" "#FLG03"
+			(at 117.475 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 114.3 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from. Declares the externally supplied ground net for ERC."
+			(at 119.38 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f1b9f0d-5df0-4386-98bc-7627be2b3cb3")
+		)
+		(instances
+			(project "blkhurst-rf"
+				(path "/fe3e3683-c537-4fac-9094-b372df36db88"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
