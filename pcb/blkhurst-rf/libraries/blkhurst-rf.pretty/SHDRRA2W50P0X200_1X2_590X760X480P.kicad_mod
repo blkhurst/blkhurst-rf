@@ -8,7 +8,7 @@
 	(property "Reference" "J**"
 		(at -1 -3.5 0)
 		(layer "F.SilkS")
-		(uuid "c2ee6a09-6c51-43ba-b436-cf1879ab9660")
+		(uuid "e9b4d2cc-0694-49b5-9715-7e877c0eb7ed")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "ec1b5362-d06f-4b48-912b-3675db91f8f6")
+		(uuid "32c2d2fe-13e2-4603-8cff-88b5cb4fb0fe")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -32,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b0228421-ba8a-4bfd-9a23-0f21da5dd2c0")
+		(uuid "782cf684-f93b-4802-a267-d28b812dad31")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -43,7 +43,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "69b02eef-fc68-4d35-8b92-60b62ae53d55")
+		(uuid "8ed2ec87-c18a-4538-91de-0d0ea4ee6e77")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -60,7 +60,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "3978b444-0e51-4c45-a590-17c0f73fa74b")
+		(uuid "3475e30e-03b2-4d91-ae8c-9771cb67a74a")
 	)
 	(fp_line
 		(start 1.95 -6.25)
@@ -70,7 +70,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f26de7e4-4107-423a-92b0-8937a55c830e")
+		(uuid "ceb910d2-28aa-4cab-81d3-85cc0bbe6abb")
 	)
 	(fp_line
 		(start 1.95 0)
@@ -80,7 +80,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1f721cea-dcdd-46d9-9385-12e6d6322dff")
+		(uuid "ab2e0977-9f86-46b7-8a2c-6022b893c368")
 	)
 	(fp_line
 		(start -4.2 -6.5)
@@ -90,7 +90,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "221ada05-a9cd-48e8-b303-857046f78181")
+		(uuid "de5aa1b9-b246-4a52-a3b7-95b06268534d")
 	)
 	(fp_line
 		(start -4.2 1.6)
@@ -100,7 +100,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "58e9930a-c8bc-4818-b7ea-c2d3ff1904a1")
+		(uuid "d8a8aa74-ab89-4ad8-98d2-25b4ff7a3223")
 	)
 	(fp_line
 		(start 2.2 -6.5)
@@ -110,7 +110,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "380821e2-b7b8-4373-b0e6-9d6bd2f6b15e")
+		(uuid "34b3b2da-891a-42c8-a13d-8d092fdd9355")
 	)
 	(fp_line
 		(start 2.2 1.6)
@@ -120,7 +120,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "c5d39b30-507a-4b73-bced-e062676306e9")
+		(uuid "f0c1b86d-5046-4b85-af5c-f2e18450938d")
 	)
 	(fp_line
 		(start -3.95 -6.25)
@@ -130,7 +130,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "62bf6b84-07e4-4eed-ad8e-dbe297ea6e88")
+		(uuid "a5e4c272-8cd5-4a1e-a08c-4dc13470b11e")
 	)
 	(fp_line
 		(start -3.95 1.35)
@@ -140,7 +140,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "347b2966-84a3-4ed0-bd0d-9f24fce4e6b1")
+		(uuid "77d04e1a-84c0-4715-8344-5a17949d23b5")
 	)
 	(fp_line
 		(start 1.95 -6.25)
@@ -150,7 +150,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "72070345-f024-49ba-abbc-f7fdfd097762")
+		(uuid "d300f52b-813d-4cdb-971e-060b04023f6a")
 	)
 	(fp_line
 		(start 1.95 1.35)
@@ -160,13 +160,13 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9718fe02-5a53-4154-8efc-3f4de62ec5c8")
+		(uuid "7ef9c071-bc9f-403a-9942-0b930b53adb8")
 	)
 	(fp_text user "+"
 		(at -2 2.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "fa001f5b-6b45-4ec2-b88f-8337e48310d0")
+		(uuid "ddb84c95-91d2-4453-b603-fe3f451fb8ad")
 		(effects
 			(font
 				(size 1 1)
@@ -179,7 +179,7 @@
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "cf4878b8-ba13-4358-ba8e-4b07c194df9c")
+		(uuid "09afb71f-c06a-4544-b0f9-8c4388acac4d")
 		(effects
 			(font
 				(size 1 1)
@@ -191,7 +191,7 @@
 	(fp_text user "${REFERENCE}"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "539d0bc6-5336-490c-a407-e22d82f5307a")
+		(uuid "413a306c-a586-420f-94bd-23949fe03430")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -205,7 +205,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8aa5cbbc-8dac-42b9-8fd6-cfd4d507515d")
+		(uuid "952aa64c-733c-4718-98b5-cb4e1711ff3b")
 	)
 	(pad "2" thru_hole circle
 		(at -2 0)
@@ -213,18 +213,18 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "33323b4d-b48f-4518-8dbd-7aa220b8a0a4")
+		(uuid "163f98d1-acfc-4090-a0bd-ae2994d4fd93")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/libraries/3dmodels/S2B-PH-K-S_LF__SN_.stp"
+	(model "${KIPRJMOD}/libraries/3dmodels/S2B-PH-K-S.STEP"
 		(offset
-			(xyz 0 0 0)
+			(xyz -1 -0.2 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 -0 -180)
 		)
 	)
 )
