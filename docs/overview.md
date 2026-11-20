@@ -54,9 +54,52 @@ Create and understand the components with key bullets.
 
 - Symbol and footprint unavailable, created from manufacturers datasheet.
 
-### LTC2954 (CDDB-1)
-
 ## Circuit Design
+
+### ESP32-C3FH4X
+
+<img src="./circuit_001 - ESP32.png" height=300  />
+<img src="./circuit_001 - esp32c3-sche-core.png" height=300  />
+
+- Followed the [reference schematic](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c3/schematic-checklist.html) closely.
+- Omitted the 2.4 GHz antenna circuit and left LNA_IN unconnected. Not using Wi-Fi or Bluetooth.
+- Chose 10 pF crystal capacitors after comparing to Waveshare and Picoclick with similar setups and crystals. For my 10 pF-load crystal, the [formula](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c3/schematic-checklist.html#external-crystal-clock-source-compulsory) assumes 5 pF stray capacitance. This is intended to be verified on the completed board.
+- Used Espressif's recommended 10 kΩ resistor and 1 µF capacitor to delay chip enable while 3.2 V stabilises.
+- Used Espressif's recommended 33 Ω series resistors on USB D− and D+ for signal quality.
+
+GPIO allocation. **Bold GPIOs are strapping pins**; their levels matter during reset. `_N` means active low.
+
+| GPIO  | Label         | Use / reason                                      |
+| ----- | ------------- | ------------------------------------------------- |
+| 0     | `CC_GDO0`     | Radio interrupt.                                  |
+| 1     | `LCD_RESET_N` | Display reset.                                    |
+| **2** | `SPI_MISO`    | Native SPI data; pulled high at reset.            |
+| 3     | `PWR_KILL_N`  | Pull low to request shutdown through LTC2954.     |
+| 4     | `BAT_SENSE`   | ADC1_CH4 battery measurement through the divider. |
+| 5     | `LCD_DC`      | Display command/data selection.                   |
+| 6     | `SPI_SCK`     | Native SPI clock; shared by radio and display.    |
+| 7     | `SPI_MOSI`    | Native SPI data; shared by radio and display.     |
+| **8** | `LCD_CS_N`    | Display select; pulled high at reset.             |
+| **9** | `BTN_DOWN_N`  | Down button; BOOT when held during reset.         |
+| 10    | `CC_CS_N`     | Native radio select; pulled high at reset.        |
+| 18    | `USB_DM`      | USB D−                                            |
+| 19    | `USB_DP`      | USB D+                                            |
+| 20    | `PWR_INT_N`   | Power/Up button, read through LTC2954 interrupt.  |
+| 21    | -             | Spare.                                            |
+
+#### GPIO choices
+
+- **GPIO18/19:** Fixed pins for USB programming and debugging.
+- **GPIO2/6/7/10:** Keep the native SPI mapping. Both chip selects start high; CC1101 MISO must remain high-impedance when deselected (IOCFG1 = 0x2E) so GPIO2's pull-up controls its reset level.
+- **GPIO4:** Uses ADC1 for battery measurement; analogue inputs require an ADC-capable pin.
+- **GPIO9:** Lets the second button double as BOOT during reset.
+- **GPIO8:** Its startup pull-up also keeps the display deselected.
+- **GPIO0/1/3/5/20:** Flexible. GPIO3 starts high-impedance, so its pull-up keeps KILL inactive; firmware will use open-drain to pull it low for shutdown.
+- **GPIO21:** Spare, though it may output UART boot messages.
+
+> Power-off/on uses the LTC2954. Neither button can wake the ESP32 from deep sleep with this allocation; that would require a wake input on GPIO0–5.
+
+References: [SPI mapping](https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/api-reference/peripherals/spi_master.html#gpio-matrix-and-io-mux), [strapping pins](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c3/schematic-checklist.html#strapping-pins), [deep-sleep wake](https://docs.espressif.com/projects/esp-idf/en/latest/esp32c3/api-reference/peripherals/gpio.html), [CC1101 section 26](https://www.ti.com/lit/ds/symlink/cc1101.pdf), [LTC2954](https://www.analog.com/media/en/technical-documentation/data-sheets/2954fb.pdf).
 
 ### USB-C
 
