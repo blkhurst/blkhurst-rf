@@ -7309,6 +7309,18 @@
 		(at 270.51 214.63)
 		(uuid "3a5336be-2a2d-4e16-a8ce-75b529efd95f")
 	)
+	(no_connect
+		(at 142.24 55.88)
+		(uuid "8c145a90-e062-4b43-853d-f5947f6a3cf4")
+	)
+	(no_connect
+		(at 66.04 82.55)
+		(uuid "d2aad33f-17d7-4b12-a445-0dfbf9e15f31")
+	)
+	(no_connect
+		(at 162.56 66.04)
+		(uuid "d877184b-a15f-4dcc-abe3-e551df283c76")
+	)
 	(wire
 		(pts
 			(xy 185.42 181.61) (xy 186.69 181.61)
@@ -8308,6 +8320,16 @@
 			(type default)
 		)
 		(uuid "49c98352-a377-462e-8c54-195ebf426b9d")
+	)
+	(wire
+		(pts
+			(xy 50.8 132.08) (xy 86.36 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a24982f-cc7f-469e-bba3-7536014181f8")
 	)
 	(wire
 		(pts
@@ -10929,16 +10951,6 @@
 		)
 		(uuid "fe44a2a3-a116-41fe-8298-bb9b10e11997")
 	)
-	(wire
-		(pts
-			(xy 50.8 132.08) (xy 86.36 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffc006f5-5d89-4dee-a8bf-045755d8546d")
-	)
 	(label "CHIP_EN"
 		(at 50.8 97.79 0)
 		(effects
@@ -10948,6 +10960,26 @@
 			(justify left bottom)
 		)
 		(uuid "007725d8-8c73-4587-a58b-c463a9390577")
+	)
+	(label "PWR_INT_N"
+		(at 142.24 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02561cac-ae1e-4fd6-865a-2895dc6f7cc5")
+	)
+	(label "USB_DM"
+		(at 142.24 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "027d20c6-4054-4807-9eb6-a32dc368fbad")
 	)
 	(label "LCD_CS_N"
 		(at 346.71 177.8 0)
@@ -11009,6 +11041,16 @@
 		)
 		(uuid "23491c30-b719-448c-9432-cd25ebc6955c")
 	)
+	(label "CC_GDO0"
+		(at 50.8 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36dcbde0-5d51-4184-ad65-1b830c928697")
+	)
 	(label "PWR_INT_N"
 		(at 318.77 200.66 0)
 		(effects
@@ -11028,6 +11070,16 @@
 			(justify left bottom)
 		)
 		(uuid "3d8dc382-2fbc-45b4-b912-f9892592538b")
+	)
+	(label "BTN_DOWN_N"
+		(at 50.8 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4328f67a-ba1d-4cb6-9a60-3a5c1b7e9b0f")
 	)
 	(label "PWR_KILL_N"
 		(at 318.77 204.47 0)
@@ -11089,6 +11141,76 @@
 		)
 		(uuid "81bb1f74-b747-48f8-b013-dc13ce91371a")
 	)
+	(label "CC_CS_N"
+		(at 50.8 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84f866fb-4ee3-4ab4-bde9-0297cfb1bb28")
+	)
+	(label "LCD_DC"
+		(at 50.8 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c94d4b1-d983-46c7-827e-bbca14f1a01f")
+	)
+	(label "USB_DP"
+		(at 99.06 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d16bc9c-4479-47ff-b798-ff427e5fba5a")
+	)
+	(label "LCD_RESET_N"
+		(at 50.8 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e047d70-16d4-4e8a-8adb-8b7a0594a993")
+	)
+	(label "SPI_SCK"
+		(at 50.8 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e33d0ed-7653-4c21-8da6-35379acf55cb")
+	)
+	(label "SPI_MOSI"
+		(at 50.8 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "94c0da8e-d7d9-4ace-aaf4-4eb67eab19ba")
+	)
+	(label "PWR_KILL_N"
+		(at 50.8 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c7899f0-e7c7-427a-8f86-382dce80cac7")
+	)
 	(label "VDD_RF"
 		(at 287.02 111.76 180)
 		(effects
@@ -11098,6 +11220,16 @@
 			(justify right bottom)
 		)
 		(uuid "9ee69048-e21e-430f-8fdb-e81e8a1e656c")
+	)
+	(label "LCD_CS_N"
+		(at 50.8 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad3bb7ed-c793-471f-b157-a2ec8da3f36f")
 	)
 	(label "REG_EN"
 		(at 318.77 196.85 0)
@@ -11119,16 +11251,6 @@
 		)
 		(uuid "b9dfbead-169c-4dde-86cb-dab05f089ee7")
 	)
-	(label "CC_GDO2"
-		(at 162.56 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c0acc702-088e-4bf5-b150-d5c895af2b99")
-	)
 	(label "VDD_SPI"
 		(at 132.08 97.79 0)
 		(effects
@@ -11138,6 +11260,16 @@
 			(justify left bottom)
 		)
 		(uuid "c0fefd4f-678f-45b3-9580-76410ee8924b")
+	)
+	(label "USB_DM"
+		(at 99.06 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7036249-d17c-4da9-9ac3-6ed57bd3e6a0")
 	)
 	(label "SPI_SCK"
 		(at 162.56 71.12 0)
@@ -11149,6 +11281,16 @@
 		)
 		(uuid "cb9b7c93-a031-4c20-93cd-aed8b72a5968")
 	)
+	(label "USB_DP"
+		(at 142.24 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cf3e7960-8a12-4252-88fe-63ee70f9da81")
+	)
 	(label "SPI_MISO"
 		(at 365.76 87.63 0)
 		(effects
@@ -11158,6 +11300,16 @@
 			(justify left bottom)
 		)
 		(uuid "d407eb7b-80d9-4de8-91ea-0935352c4ba6")
+	)
+	(label "BAT_SENSE"
+		(at 50.8 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "db0cb3a6-ed58-43f8-9b33-a3220b2996ba")
 	)
 	(label "CC_CS_N"
 		(at 162.56 68.58 0)
@@ -11179,53 +11331,15 @@
 		)
 		(uuid "e2739baf-9688-47a6-beb4-68a8c5ab2cfb")
 	)
-	(global_label "USB_DM"
-		(shape input)
-		(at 99.06 184.15 0)
-		(fields_autoplaced yes)
+	(label "SPI_MISO"
+		(at 50.8 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "a269b208-a296-4cca-93d6-cd211ec82c69")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.5442 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "USB_DP"
-		(shape input)
-		(at 99.06 176.53 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ad95e959-9a9a-43b7-b563-352ee1452990")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.3628 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "f5f6bc86-f016-45cf-a122-1a032a6cab96")
 	)
 	(symbol
 		(lib_id "power:GND")
