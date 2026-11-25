@@ -1,0 +1,485 @@
+(footprint "CONSMA024-G-T"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TE/Linx CONSMA024-G(-T), 50 ohm SMA jack, PCB cutout mount. TE customer drawing CONSMA024-X-CD rev A (13 Aug 2026), sheet 1. Pad 1 signal, both pad 2 ground. Origin: centre of board-edge opening; board interior is +Y, mating direction -Y. Dwgs.User shows NOMINAL 7.10 x 7.10 mm edge notch: implement in PCB Edge.Cuts with manufacturing tolerances and router-corner relief verified during board layout. Connector body extends 3 mm below top mounting surface. https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=CONSMA024-X-CD&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=CONSMA024-G-T")
+	(tags "SMA TE Linx CONSMA024-G CONSMA024-G-T cutout edge mount")
+	(property "Reference" "REF**"
+		(at 0 10.5 0)
+		(layer "F.SilkS")
+		(uuid "b754ce6f-73bd-44e1-b174-ee656a02180d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONSMA024-G-T"
+		(at 0 -7.5 0)
+		(layer "F.Fab")
+		(uuid "764ca0e7-966d-490d-b14a-be98dba25665")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e768e26f-3350-4a53-9dde-6160d97ee29d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87e265f0-669e-4c8f-9719-95b82cd35461")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.95 0.3)
+		(end -4.95 7.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6f32b0f5-50bc-410e-ac05-492060ad2427")
+	)
+	(fp_line
+		(start -4.95 7.4)
+		(end -3.3 7.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f7e6879b-3160-4d2d-a88c-7fa08f7506d3")
+	)
+	(fp_line
+		(start 3.3 7.4)
+		(end 4.95 7.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bee442d5-afd3-4c80-8510-7f380cf855f2")
+	)
+	(fp_line
+		(start 4.95 0.3)
+		(end 4.95 7.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "97aae9f0-4b77-4470-840b-f523a04739b2")
+	)
+	(fp_line
+		(start -6 0)
+		(end -3.55 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "c2def187-533b-4b3e-8e00-1b02ba6e3680")
+	)
+	(fp_line
+		(start -3.55 0)
+		(end -3.55 7.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "adbe4480-cea2-451e-aa17-a79a236a2cc2")
+	)
+	(fp_line
+		(start -3.55 7.1)
+		(end 3.55 7.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "0632186d-efe8-4bb9-af8b-35f638ea3b66")
+	)
+	(fp_line
+		(start 3.55 0)
+		(end 6 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f90f9388-aab5-4500-84b5-e6aafc1388ab")
+	)
+	(fp_line
+		(start 3.55 7.1)
+		(end 3.55 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "877dce5f-1b97-4579-8784-a15685f1b5cc")
+	)
+	(fp_line
+		(start -4 -6.5)
+		(end 4 -6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "cda46c9b-f287-46cd-bf14-23fc5b631c7f")
+	)
+	(fp_line
+		(start -4 7.5)
+		(end -4 -6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "d7024a39-b4f3-4c83-9e79-f89aa4330fcf")
+	)
+	(fp_line
+		(start 4 -6.5)
+		(end 4 7.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "40a425ba-0947-4f74-8fe9-409876bdead6")
+	)
+	(fp_line
+		(start 4 7.5)
+		(end -4 7.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "6b78dd19-61a9-486b-a3cc-c69335f3fc69")
+	)
+	(fp_line
+		(start -5.15 -6.5)
+		(end 5.15 -6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "cce63faf-4264-49c2-b261-88b4f0e5b6a6")
+	)
+	(fp_line
+		(start -5.15 9.7)
+		(end -5.15 -6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "54c2cb47-7555-4f97-b7ab-fba720821ce3")
+	)
+	(fp_line
+		(start 5.15 -6.5)
+		(end 5.15 9.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "63b91c40-826d-4e2a-8842-c6c42209c476")
+	)
+	(fp_line
+		(start 5.15 9.7)
+		(end -5.15 9.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d7285c76-1879-471c-98b8-5626797cd9b4")
+	)
+	(fp_line
+		(start -4.5 0)
+		(end 4.5 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e722412e-c7d4-4fdb-85f5-d19861e6572e")
+	)
+	(fp_line
+		(start -4.5 7)
+		(end -4.5 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "81d45020-36a2-421b-b5ee-0aeacfe6397c")
+	)
+	(fp_line
+		(start -3.175 -5.4)
+		(end 3.175 -5.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "13d0d79d-0fb3-4cdf-bef5-44198daf5da7")
+	)
+	(fp_line
+		(start -3.175 0)
+		(end -3.175 -5.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "78a5b661-4cba-4cc2-b2f9-9f1f07c1ea68")
+	)
+	(fp_line
+		(start -2.7 -6)
+		(end 2.7 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "80c84d99-9f10-41f3-835f-e5e3805ed79f")
+	)
+	(fp_line
+		(start -2.7 -5.4)
+		(end -2.7 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "07710b79-248f-4621-9ee7-ff68d457e61a")
+	)
+	(fp_line
+		(start -0.38 7)
+		(end 0.38 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "bae5cc88-501a-4388-88ed-dfd4f42dc22f")
+	)
+	(fp_line
+		(start -0.38 9)
+		(end -0.38 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "dd7d14ef-376c-4134-84f2-b4bc73c90213")
+	)
+	(fp_line
+		(start 0.38 7)
+		(end 0.38 9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "92100096-cf8a-4b09-affe-2a0dbfde8321")
+	)
+	(fp_line
+		(start 0.38 9)
+		(end -0.38 9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "cfc5deb1-0720-45a2-a073-3e7e6aceb104")
+	)
+	(fp_line
+		(start 2.7 -6)
+		(end 2.7 -5.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a803c5d8-f4c6-4b34-8578-b6af2eb8d269")
+	)
+	(fp_line
+		(start 2.7 -5.4)
+		(end -2.7 -5.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1c43c537-3b71-44a8-a41a-e7ddceb814dd")
+	)
+	(fp_line
+		(start 3.175 -5.4)
+		(end 3.175 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8abb50db-4cde-4186-ae91-dbe4aa498cde")
+	)
+	(fp_line
+		(start 3.175 0)
+		(end -3.175 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c6b7ade8-0b91-4b78-a0f8-05691c623a1b")
+	)
+	(fp_line
+		(start 4.5 0)
+		(end 4.5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4317f2ff-4c43-4028-944c-58e94346c6da")
+	)
+	(fp_line
+		(start 4.5 7)
+		(end -4.5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ff802224-1a0d-4699-afe3-196efb5ec4d8")
+	)
+	(fp_text user "1"
+		(at 1.25 8.45 0)
+		(layer "F.SilkS")
+		(uuid "cd383ce3-abe8-42a8-83f6-2df6e8fd4544")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "PCB CUTOUT"
+		(at 0 2 0)
+		(layer "Dwgs.User")
+		(uuid "cf37ed5e-9881-4539-99e7-e6aca56673c8")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "7.10 x 7.10"
+		(at 0 4.7 0)
+		(layer "Dwgs.User")
+		(uuid "222d92e4-27c4-4af2-8c65-b9a9ae6d5b32")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "PCB EDGE"
+		(at 7.8 0 0)
+		(layer "Dwgs.User")
+		(uuid "7677c87a-bc4e-4eaf-897d-f277aefb2128")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "Nominal guide: add Edge.Cuts + router relief in PCB layout"
+		(at 0 12 0)
+		(layer "Cmts.User")
+		(uuid "3f782087-97cf-4444-885f-d37cf9983f46")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.3 0)
+		(layer "F.Fab")
+		(uuid "00112254-e961-47f6-bd92-5c61baa35b34")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 8.45)
+		(size 1 1.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4a3d77cd-aeb9-4b86-bbf7-5ef89c358547")
+	)
+	(pad "2" smd rect
+		(at -4.099999 3.55)
+		(size 1.1 7.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "dad50cf6-4eb7-4f14-89ee-9c63e1274bd2")
+	)
+	(pad "2" smd rect
+		(at 4.099999 3.55)
+		(size 1.1 7.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "bf13e154-5306-46c2-8fa5-609d3f68b902")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/3dmodels/CONSMA024-G-T.STEP"
+		(offset
+			(xyz 0 -7 0.12)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)

@@ -2545,10 +2545,14 @@
 			)
 			(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/Molex/503480-0800?qs=bodV9ulq6Gz33SKuZL445g%3D%3D"
 				(at 0 0 0)
-				(hide yes)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects (font (size 1.27 1.27)))
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(symbol "503480-0800_0_1"
 				(rectangle
@@ -5451,31 +5455,47 @@
 			)
 			(property "Manufacturer_Name" "GCT"
 				(at 0 0 0)
-				(hide yes)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects (font (size 1.27 1.27)))
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Manufacturer_Part_Number" "USB4215-03-A"
 				(at 0 0 0)
-				(hide yes)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects (font (size 1.27 1.27)))
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Mouser Part Number" "640-USB4215-03-A"
 				(at 0 0 0)
-				(hide yes)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects (font (size 1.27 1.27)))
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/GCT/USB4215-03-A?qs=IKkN%2F947nfBipec8wvDabA%3D%3D"
 				(at 0 0 0)
-				(hide yes)
 				(show_name no)
 				(do_not_autoplace no)
-				(effects (font (size 1.27 1.27)))
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
 			)
 			(symbol "USB4215-03-A_1_1"
 				(rectangle
@@ -14111,7 +14131,7 @@
 				)
 			)
 		)
-		(property "Footprint" "blkhurst-rf:SMA_60312202114514_EdgeMount"
+		(property "Footprint" "blkhurst-rf:CONSMA024-G-T"
 			(at 339.09 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14122,7 +14142,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/60312202114514.pdf"
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=CONSMA024-X-CD&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=CONSMA024-G-T"
 			(at 339.09 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14144,7 +14164,7 @@
 				)
 			)
 		)
-		(property "Assembly note" "Edge-launch SMA for 1.6 mm PCB. Seat fully against board edge and solder all five contacts."
+		(property "Assembly note" "PCB cutout SMA. Seat mounting shoulders on top ground lands; solder both ground lands and centre contact."
 			(at 332.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14155,7 +14175,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Würth Elektronik"
+		(property "Manufacturer_Name" "TE Connectivity / Linx"
 			(at 332.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14166,7 +14186,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "60312202114514"
+		(property "Manufacturer_Part_Number" "CONSMA024-G-T"
 			(at 332.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14177,7 +14197,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "710-60312202114514"
+		(property "Mouser Part Number" "712-CONSMA024-G-T"
 			(at 332.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14188,7 +14208,7 @@
 				)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/Wurth-Elektronik/60312202114514?qs=sGAEpiMZZMug9GoBKXZ75wzSOkQBy5O%252B3miomKJ%252BJHUTPQIbk3wacQ%3D%3D"
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/en/ProductDetail/TE-Connectivity-Linx-Technologies/CONSMA024-G-T?qs=DPoM0jnrROX5PoHDvMWubA%3D%3D"
 			(at 332.74 53.34 0)
 			(hide yes)
 			(show_name no)
